@@ -1,2 +1,2 @@
-viam-sdk==0.86.0
+viam-sdk==0.86.1
 python-periphery
